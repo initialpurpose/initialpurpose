@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I am a 1st year Computer Science student at Newcastle University.
+
+In my spare time, I'm currently completing The Odin Project to learn HTML, CSS, and JavaScript.
+
 <!--
 **initialpurpose/initialpurpose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
